@@ -2,7 +2,7 @@
 
 
 ## My feature branch changes
-Here I change for branch. Second change. 
+Here I change for branch. Second change. Third changes. 
 
 ## Git Conflict Resolve Test
 
